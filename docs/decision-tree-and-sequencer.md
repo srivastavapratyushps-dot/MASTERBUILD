@@ -2,6 +2,8 @@
 
 Proposed design, 8 December 2026. This operationalizes the [cross-area methodology](dynamic-scenario-methodology.md). The [function register](function-register.md) currently lists zero verified functions.
 
+Use the [financial operation decision table](finance-operation-decisions.md) to identify evidence requirements, material questions and stopping points for each requested result.
+
 ## One entry point, two decisions
 
 Identification returns a decision for each requested output, the facts that determined it and the unresolved conditions. Sequencing accepts an eligible route and returns an ordered dependency graph. A route can be known while evidence is missing. Keep that state so supplying a missing file resumes the same job.
