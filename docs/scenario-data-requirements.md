@@ -15,7 +15,7 @@ These are design cases. Start with the requested decision and deliverable, then 
 | Personal finance: Where did my money go? | Import only authorized statements locally, account roster, date coverage and opening/closing balances | Match internal transfers and reconcile balances; identify omitted accounts before reporting household totals | Private spending summary and exceptions |
 | Workbook assurance: Is this existing model reliable? | Inspect an authorized workbook, its assumptions and independently sourced controls | Trace formulas and recompute material outputs; distinguish arithmetic consistency from verification of underlying figures | Findings by cell, severity, evidence and unresolved checks |
 
-## First scenario to detail: P06 monthly management reporting
+## Example decision branches within monthly management reporting
 
 1. Confirm the question, reporting month, currency, entity, budget version and whether the user wants a full pack or a subset.
 2. When both exports, roster and independent controls are available, preserve the originals, map exact rows and verify every required account and total before calculating results.
@@ -24,4 +24,4 @@ These are design cases. Start with the requested decision and deliverable, then 
 5. When values reconcile but a cause lacks evidence, publish the supported movement with an open management question. A zero budget produces an absolute variance and an undefined percentage.
 6. Completion requires the workbook and management report to agree with the independently checked table. Deliver opening instructions, source references and reproduction steps in the permitted environment.
 
-Next design step: specify P06 input fields, sign conventions, control provenance and expected results for ordinary, zero-budget, credit, missing-account and duplicate-row cases. Review those acceptance examples before implementation.
+Next design step: complete the [cross-area scenario coverage gate](dynamic-scenario-methodology.md) across every in-scope operation before selecting an implementation. These ten briefs are examples for analysis.
